@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twogether AI: Designing a Privacy-First AI Agent | Baavana Podugu</title>
+<meta name="description" content="A team design for a privacy-first AI agent that plans, decides, uses tools, and asks for approval before consequential actions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Baavana Podugu<span>.</span></a>
+  <ul>
+    <li><a class="link" href="index.html">Home</a></li>
+    <li><a class="link" href="index.html#skills">Skills</a></li>
+    <li><a class="link active" href="index.html#artifacts">Artifacts</a></li>
+  </ul>
+</div></nav>
+
+<header class="art-hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Artifact 4 · AI Agent Design · Team Project</span>
+    <h1>Twogether AI: Designing a Privacy-First AI Agent</h1>
+    <p class="lead">An AI agent should do more than answer questions. It should plan, decide, use tools, and complete tasks, while knowing when to stop and ask. In a startup challenge during our course residency, my team designed Twogether AI, a privacy-first agent that helps couples turn care into coordinated action. I proposed the core idea and the name.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="assets/twogether-ai-deck.pdf" target="_blank" rel="noopener">View the pitch deck (PDF)</a>
+    </div>
+  </div>
+  <div class="thumbbox"><img src="assets/twogether-thumb.jpg" alt="Twogether AI title slide: Less Guessing. More Care."></div>
+</div></header>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>5</b><span>autonomous tasks</span></div>
+    <div class="fact"><b>6</b><span>steps from goal to completed plan</span></div>
+    <div class="fact"><b>3</b><span>privacy levels per item</span></div>
+    <div class="fact"><b>$100K</b><span>MVP budget plan</span></div>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <aside class="toc">
+    <a href="#description">Description</a>
+    <a href="#role">My Role</a>
+    <a href="#objective">Objective</a>
+    <a href="#process">Process</a>
+    <a href="#design">Key Design Decisions</a>
+    <a href="#deliverable">The Deliverable</a>
+    <a href="#tools">Tools</a>
+    <a href="#value">Value Proposition</a>
+    <a href="#references">References</a>
+  </aside>
+
+  <main class="content">
+    <section id="description">
+      <h2>Description</h2>
+      <p>Twogether AI is a concept for a lifestyle and shared-wellness agent for couples. Many partners care deeply but don’t always know what the other person needs, such as comfort, space, help, or a favorite treat. Their preferences are also scattered across many apps. Twogether helps partners share needs on their own terms and turns that understanding into action: planning dates, coordinating calendars, organizing favorites, preparing private wellness reminders, and following up on shared tasks.</p>
+      <p><em>Note: Twogether AI is a product design concept created for a startup challenge. It has not been built as a working app. This artifact shows the agent’s design, workflow, permission rules, and business plan.</em></p>
+      <div class="callout"><strong>Privacy is the product, not an afterthought.</strong> Every item can be kept <em>private</em>, shared as a <em>hint only</em> (the need without the sensitive reason), or <em>shared</em> with explicit approval that can be revoked later.</div>
+    </section>
+
+    <section id="role">
+      <h2>My Role</h2>
+      <p>This was a team project completed by Group 1, six classmates, during the AIML-500 residency. <strong>I proposed the core idea of a privacy-first agent for couples and created the name and brand concept “Twogether AI”</strong> (two + together). The full team then developed the design, business model, and slides together.</p>
+    </section>
+
+    <section id="objective">
+      <h2>Objective</h2>
+      <p>The challenge was to imagine our team had received $100,000 from an investor to build an AI agent that solves a real-world problem and could become a successful product. The agent had to do more than chat. It had to independently plan, make decisions, use tools, and complete tasks. We had 20 minutes to design it and then presented it to the class.</p>
+    </section>
+
+    <section id="process">
+      <h2>Process</h2>
+      <ol class="steps">
+        <li><strong>Chose a problem.</strong> Instead of the suggested options, we invented our own agent around a real gap: partners who care about each other but struggle to know and act on each other’s needs.</li>
+        <li><strong>Defined users and tasks.</strong> We identified three user groups (busy couples, long-distance couples, and partners with different support needs) and five tasks the agent could complete on its own.</li>
+        <li><strong>Mapped the agent workflow.</strong> We traced how the agent moves from a goal, such as “Plan a relaxing Friday night,” to a finished plan: understand, retrieve, research, plan, approve, execute.</li>
+        <li><strong>Set autonomy boundaries.</strong> We separated decisions the agent can make alone from actions that always need a person’s approval.</li>
+        <li><strong>Built the business case.</strong> We designed freemium pricing, allocated the $100,000 budget, and explained why customers would choose this agent over a general chatbot.</li>
+      </ol>
+    </section>
+
+    <section id="design">
+      <h2>Key Design Decisions</h2>
+      <div class="vp">
+        <div>
+          <h3>Can act without new approval</h3>
+          <ul>
+            <li>Rank activities using shared preferences</li>
+            <li>Find free calendar slots</li>
+            <li>Organize private reminders</li>
+            <li>Update favorites the user entered</li>
+            <li>Follow up on already-authorized tasks</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Must ask first</h3>
+          <ul>
+            <li>Share health or cycle details</li>
+            <li>Send a new sensitive message</li>
+            <li>Purchase or book an experience</li>
+            <li>Change shared commitments</li>
+            <li>Connect accounts or expand access</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:16px">The guiding principle: the agent should act independently <strong>only within clearly defined permissions</strong>. Anything involving money, sensitive information, or another person’s commitments requires approval.</p>
+    </section>
+
+    <section id="deliverable">
+      <h2>The Deliverable</h2>
+      <p>Our 14-slide pitch deck presents the problem, users, product experience, tasks, tools, workflow, autonomy rules, business model, and comparison with a general chatbot.</p>
+      <div class="gallery">
+        <figure><img src="assets/twogether-slide-03.jpg" alt="Slide: Privacy is the product, with Private, Hint only, and Share levels"><figcaption>Figure 1. Three privacy levels that each partner controls.</figcaption></figure>
+        <figure><img src="assets/twogether-slide-09.jpg" alt="Slide: six steps from a goal to a completed plan"><figcaption>Figure 2. The agent’s six-step workflow from goal to completed plan.</figcaption></figure>
+        <figure><img src="assets/twogether-slide-10.jpg" alt="Slide: decisions the agent can make alone versus actions needing approval"><figcaption>Figure 3. Autonomous decisions vs. actions that require human approval.</figcaption></figure>
+        <figure><img src="assets/twogether-slide-12.jpg" alt="Slide: freemium pricing and $100,000 budget allocation"><figcaption>Figure 4. Freemium business model and the $100,000 MVP budget.</figcaption></figure>
+      </div>
+      <figure><img src="assets/twogether-slide-13.jpg" alt="Slide: comparison table of a general chatbot and Twogether AI"><figcaption>Figure 5. Why an agent with a dedicated, privacy-aware workflow beats a general chatbot.</figcaption></figure>
+    </section>
+
+    <section id="tools">
+      <h2>Tools and Technologies Used</h2>
+      <ul>
+        <li><strong>AI agent design concepts:</strong> goal decomposition, tool use, autonomous decision-making, and human-in-the-loop approval</li>
+        <li><strong>Privacy by design:</strong> consent-based sharing with private, hint-only, and shared levels</li>
+        <li><strong>Planned integrations:</strong> calendars (Google Calendar, Outlook), maps and reservations, music and watchlists, manual wellness logs, push notifications, and an encrypted permission engine</li>
+        <li><strong>Microsoft PowerPoint:</strong> the team pitch deck</li>
+        <li><strong>Generative AI assistance:</strong> Claude (Anthropic) to help adapt the team deck into this portfolio page</li>
+      </ul>
+    </section>
+
+    <section id="value">
+      <h2>Value Proposition</h2>
+      <div class="vp">
+        <div>
+          <h3>Unique Value</h3>
+          <p>Product teams designing AI agents can reuse this project’s two core frameworks: a clear “can act alone / must ask first” list and a three-level consent model (private, hint only, share). Together they show how to give an agent real autonomy for low-risk tasks while keeping people in control of money, sensitive data, and shared commitments.</p>
+        </div>
+        <div>
+          <h3>Relevance</h3>
+          <p>AI is moving from chatbots that answer questions to agents that take actions, and the biggest risks are actions taken without permission. Users will only trust agents that respect clear boundaries. This project shows a practical way to design those boundaries from the start, which is now a key skill for anyone building AI products.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" class="refs">
+      <h2>References</h2>
+      <p>Indiana Wesleyan University. (2026). <em>Build your own AI agent: The AI startup challenge</em> [Course residency activity, AIML-500].</p>
+    </section>
+  </main>
+</div>
+
+<footer><div class="wrap">
+  <a href="index.html#artifacts">← Back to artifacts</a>
+  <span>© 2026 Baavana Podugu</span>
+</div></footer>
+
+</body>
+</html>
