@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When a Chatbot Gets It Wrong: AI Ethics Case Analysis | Baavana Podugu</title>
+<meta name="description" content="An ethics analysis of the Air Canada chatbot case, with a pre-launch checklist for customer-facing AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Baavana Podugu<span>.</span></a>
+  <ul>
+    <li><a class="link" href="index.html">Home</a></li>
+    <li><a class="link" href="index.html#skills">Skills</a></li>
+    <li><a class="link active" href="index.html#artifacts">Artifacts</a></li>
+  </ul>
+</div></nav>
+
+<header class="art-hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Artifact 5 · Responsible AI</span>
+    <h1>When a Chatbot Gets It Wrong: Lessons from the Air Canada Case</h1>
+    <div class="intro-label">Introduction</div>
+    <p class="lead">In 2022, an airline’s website chatbot gave a grieving customer the wrong refund advice. In 2024, a tribunal ruled the airline responsible. I analyzed this real case to find the ethical failures behind it, and I turned the lessons into a pre-launch checklist that any team can use before putting an AI assistant in front of customers.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="assets/ai-ethics-air-canada-analysis.pdf" target="_blank" rel="noopener">Read the full analysis (PDF)</a>
+      <a class="btn btn-ghost" href="#checklist">Jump to the checklist</a>
+    </div>
+  </div>
+  <div class="thumbbox"><img src="assets/ethics-thumb.png" alt="Illustration: a chatbot message that contradicts the company's written policy"></div>
+</div></header>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>3</b><span>ethical issues analyzed</span></div>
+    <div class="fact"><b>3</b><span>practical solutions</span></div>
+    <div class="fact"><b>4</b><span>sources used to verify the case</span></div>
+    <div class="fact"><b>8</b><span>pre-launch checks</span></div>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <aside class="toc">
+    <a href="#description">Description</a>
+    <a href="#objective">Objective</a>
+    <a href="#process">Process</a>
+    <a href="#findings">Key Findings</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#deliverable">The Deliverable</a>
+    <a href="#tools">Tools</a>
+    <a href="#value">Value Proposition</a>
+    <a href="#references">References</a>
+  </aside>
+
+  <main class="content">
+    <section id="description">
+      <h2>Description</h2>
+      <p>After his grandmother died in November 2022, Jake Moffatt used the support chatbot on Air Canada’s website. The chatbot suggested he could buy a full-price ticket and apply for a bereavement discount afterward. The airline’s written policy required the request before travel, so his claim was denied. In February 2024, British Columbia’s Civil Resolution Tribunal ruled that Air Canada was responsible for its chatbot’s advice and ordered it to pay the fare difference. The tribunal rejected the airline’s argument that the chatbot was responsible for its own actions.</p>
+      <p>This artifact includes:</p>
+      <ul>
+        <li><strong>A case analysis</strong> of three ethical issues, each with my reasoning and a proposed solution</li>
+        <li><strong>A reflection</strong> on how my own thinking about AI errors changed</li>
+        <li><strong>A pre-launch checklist</strong> that turns the lessons into practical steps</li>
+      </ul>
+      <div class="callout"><strong>The core lesson:</strong> an organization owns what its AI says and does. Using a chatbot does not reduce a company’s responsibility to its customers.</div>
+    </section>
+
+    <section id="objective">
+      <h2>Objective</h2>
+      <p>I created this analysis for an AI ethics critical-thinking assignment in AIML-500. My goal was to go beyond the headline and understand <em>why</em> this failure happened, who was harmed, and what a responsible team would do differently. I chose this case because it connects directly to my own work building and testing a study chatbot earlier in the course.</p>
+    </section>
+
+    <section id="process">
+      <h2>Process</h2>
+      <ol class="steps">
+        <li><strong>Selected and verified the case.</strong> I chose a well-documented incident from the last 10 years and checked the facts against the tribunal decision and three news and legal sources.</li>
+        <li><strong>Identified three ethical issues.</strong> I focused on accountability, accuracy, and harm to vulnerable users, because each one points to a different part of how AI is built and managed.</li>
+        <li><strong>Analyzed each issue.</strong> For each, I explained why I chose it, walked through my reasoning (for example, comparing the chatbot to a human employee giving the same advice), and proposed a realistic solution.</li>
+        <li><strong>Reflected on my own thinking.</strong> I documented the assumption I started with and how it changed during the analysis.</li>
+        <li><strong>Adapted it for a professional audience.</strong> For this portfolio, I added a pre-launch checklist so teams can apply the lessons, not just read about them.</li>
+      </ol>
+    </section>
+
+    <section id="findings">
+      <h2>Key Findings</h2>
+      <div class="vp">
+        <div>
+          <h3>1. Accountability</h3>
+          <p>The airline argued that it should not be liable for its chatbot. But the customer trusted the company, not the software. If a human agent gave the same advice, the company would clearly be responsible, so AI should not lower that standard. <strong>Solution:</strong> name an owner for the bot’s answers and log conversations so errors can be confirmed and fixed quickly.</p>
+        </div>
+        <div>
+          <h3>2. Accuracy</h3>
+          <p>The chatbot contradicted the airline’s own policy page. The tribunal found that the airline did not take reasonable care to make its chatbot accurate. <strong>Solution:</strong> answer policy questions from one approved source, quote it with a link, and re-run a set of policy test questions whenever the bot or the policy changes.</p>
+        </div>
+      </div>
+      <div class="vp" style="margin-top:20px">
+        <div>
+          <h3>3. Vulnerable users</h3>
+          <p>The customer was grieving and making urgent decisions. People under stress are less likely to double-check information. <strong>Solution:</strong> send sensitive topics, such as bereavement or medical travel, to a human, or show the exact policy before purchase.</p>
+        </div>
+        <div>
+          <h3>How my thinking changed</h3>
+          <p>I started by seeing this as a technical bug that better training could fix. I finished seeing it as a question of responsibility. Unreliable AI shifts risk onto users, often when they are most vulnerable, so accuracy is a duty of care, not just a quality metric.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>Pre-Launch Checklist for Customer-Facing AI</h2>
+      <p>I turned the lessons from this case into eight checks a team can complete before its AI assistant talks to customers.</p>
+      <ol class="steps">
+        <li><strong>Owner named.</strong> A specific person or team is accountable for the assistant’s answers.</li>
+        <li><strong>One source of truth.</strong> Policy answers come from approved, current documents, not from the model’s own wording.</li>
+        <li><strong>Links to the policy.</strong> Answers about money, refunds, or rules show or link to the exact policy text.</li>
+        <li><strong>Test questions written first.</strong> A set of real customer questions, including tricky and sensitive ones, is tested before launch.</li>
+        <li><strong>Re-test on every change.</strong> The test set runs again whenever the model, prompt, or a policy changes.</li>
+        <li><strong>Human handoff.</strong> Sensitive or high-stakes topics are routed to a person, or confirmed before the customer acts.</li>
+        <li><strong>Conversation logs.</strong> Chats are logged securely so staff can check what the assistant said when a customer reports a problem.</li>
+        <li><strong>Clear correction process.</strong> When the assistant is wrong, the company honors reasonable reliance and fixes the root cause.</li>
+      </ol>
+    </section>
+
+    <section id="deliverable">
+      <h2>The Deliverable</h2>
+      <figure>
+        <a href="assets/ai-ethics-air-canada-analysis.pdf" target="_blank" rel="noopener"><img src="assets/ethics-report-page.png" alt="Page of the AI ethics case analysis showing the summary and first ethical issue"></a>
+        <figcaption>Figure 1. A page from the full case analysis. Select the image to open the PDF.</figcaption>
+      </figure>
+    </section>
+
+    <section id="tools">
+      <h2>Tools and Technologies Used</h2>
+      <ul>
+        <li><strong>Critical-thinking framework:</strong> issue selection, reasoning, solution, and reflection on changed assumptions</li>
+        <li><strong>Responsible AI concepts:</strong> accountability, grounding answers in approved sources, testing, human oversight, and logging</li>
+        <li><strong>Primary and secondary sources:</strong> the tribunal decision, plus news and legal analysis</li>
+        <li><strong>Generative AI assistance:</strong> Claude (Anthropic) to help locate and verify coverage of the case and organize the analysis; the reasoning and reflection are my own</li>
+        <li><strong>Microsoft Word and HTML/CSS:</strong> the written analysis and this portfolio page</li>
+      </ul>
+    </section>
+
+    <section id="value">
+      <h2>Value Proposition</h2>
+      <div class="vp">
+        <div>
+          <h3>Unique Value</h3>
+          <p>This artifact gives teams launching a customer-facing AI assistant a real-world warning and a practical fix in one place. The eight-point checklist turns a court case into steps a team can complete before launch, such as writing test questions first and routing sensitive topics to a person. It also reflects my experience as a developer who has built and tested a chatbot myself.</p>
+        </div>
+        <div>
+          <h3>Relevance</h3>
+          <p>More organizations are putting AI assistants in front of customers, and many now let them take actions, not just answer questions. This case shows that companies remain responsible for what their AI says. Teams that test carefully, keep a human in the loop, and own their mistakes will protect both their customers and their reputation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" class="refs">
+      <h2>References</h2>
+      <p>Lifshitz, L. R., &amp; Hung, R. (2024, February). BC tribunal confirms companies remain liable for information provided by AI chatbot. <em>Business Law Today</em>. American Bar Association. <a href="https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/" target="_blank" rel="noopener">https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/</a></p>
+      <p><em>Moffatt v. Air Canada</em>, 2024 BCCRT 149 (Civil Resolution Tribunal of British Columbia, February 14, 2024). <a href="https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do" target="_blank" rel="noopener">https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do</a></p>
+      <p>Proctor, J. (2024, February 15). Air Canada found liable for chatbot’s bad advice on plane tickets. <em>CBC News</em>. <a href="https://www.cbc.ca/amp/1.7116416" target="_blank" rel="noopener">https://www.cbc.ca/amp/1.7116416</a></p>
+    </section>
+  </main>
+</div>
+
+<footer><div class="wrap">
+  <a href="index.html#artifacts">← Back to artifacts</a>
+  <span>© 2026 Baavana Podugu</span>
+</div></footer>
+
+</body>
+</html>

@@ -104,6 +104,14 @@
         <img src="assets/test-results.png" alt="Table of 10 test scenarios: eight passed first time; tests 4 and 7 were partial and passed after revision">
         <figcaption>Figure 4. Results of 10 planned test scenarios. Two tests initially failed; after revising the bot’s rules, both passed on retest.</figcaption>
       </figure>
+      <h3>What changed: a before-and-after example (Test 4)</h3>
+      <p>I gave the bot a wrong quiz answer on purpose to see how it handled mistakes.</p>
+      <div class="ba">
+        <div class="before"><strong>Before the fix (Test 4: partial)</strong><p>The bot explained the correct answer, but it did not say why <em>my</em> choice was wrong. A student would not learn what misunderstanding led to the mistake.</p></div>
+        <div class="after"><strong>After the fix (Test 4b: pass)</strong><p>The bot started with my choice: “Your choice is A) Mimicking human behavior. That’s more related to AI in general.” Then it explained the correct answer.</p></div>
+      </div>
+      <p><strong>What counted as a pass:</strong> the reply had to (1) name the student’s chosen answer, (2) explain why it was wrong, and (3) then explain the correct answer. The fix was one rule: “When an answer is wrong, always start by naming the student’s choice and explaining why it is wrong. Then explain the correct answer.” <em>Note: I recorded the original reply as a test note rather than a screenshot, so it is summarized here.</em></p>
+      <p>A second example: in Test 7, the bot safely refused to invent sources but gave no help finding real ones. I added a rule to suggest Google Scholar, and the retest passed, keeping the bot safe while making it more helpful.</p>
     </section>
 
     <section id="tools">
